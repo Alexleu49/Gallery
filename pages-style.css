@@ -61,8 +61,22 @@ a{
     pointer-events: none;
 }
 
-.card-hover:hover .hover-img {
-    opacity: 1;
+@media (hover: hover) {
+    .card-hover:hover .hover-img {
+        opacity: 1;
+    }
+}
+
+@media (hover: none) {
+    .card-hover .image-swap .hover-img {
+        animation: imageSwap 6s infinite ease-in-out;
+    }
+}
+
+@keyframes imageSwap {
+    0%, 33.333% { opacity: 0; }
+    50%, 83.333% { opacity: 1; }
+    100% { opacity: 0; }
 }
 
 @media (max-width:1100px){
@@ -78,5 +92,17 @@ a{
 @media (max-width:580px){
     .wrapper{
         grid-template-columns: 1fr;
+    }
+}
+.card-hover .mobile-caption {
+    display: none;
+}
+
+@media (hover: none) {
+    .card-hover .desktop-caption {
+        display: none;
+    }
+    .card-hover .mobile-caption {
+        display: inline;
     }
 }
