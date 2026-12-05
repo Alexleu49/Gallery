@@ -3,6 +3,7 @@ a{
     color: inherit;
 }
 h1{text-align: center;font-size: 60px;animation: fadeIn 0.8s ease-out both;}
+h3{text-align: center;font-size: 30px;}
 .pages{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
